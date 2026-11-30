@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.log
+
+# Vosk downloaded speech model
+vosk-model-temp/
+vosk-model/

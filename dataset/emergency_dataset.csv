@@ -1,0 +1,101 @@
+text,intent
+Please help me,HELP
+I am trapped inside,HELP
+Someone please come quickly,HELP
+Help me I cannot get out,HELP
+I need immediate help,HELP
+Please somebody rescue me,HELP
+I am stuck and cannot move,HELP
+Can anyone hear me,HELP
+I am trapped under something,HELP
+Please send someone to help,HELP
+I cannot escape from here,HELP
+Somebody help me now,HELP
+I need someone to rescue me,HELP
+Please come and help me,HELP
+I am lost and need assistance,HELP
+I am unable to get out,HELP
+Please respond I need help,HELP
+I am in trouble,HELP
+Can somebody help me please,HELP
+I need urgent assistance,HELP
+There is a fire,FIRE
+The building is burning,FIRE
+I can see flames,FIRE
+Fire has started in the kitchen,FIRE
+Smoke is coming from the room,FIRE
+The house is on fire,FIRE
+There is a fire in the building,FIRE
+Flames are spreading quickly,FIRE
+The curtains have caught fire,FIRE
+A fire has started nearby,FIRE
+The office is filled with smoke,FIRE
+Please call the fire department,FIRE
+There is smoke coming from upstairs,FIRE
+The kitchen is burning,FIRE
+A nearby building is on fire,FIRE
+The fire is getting bigger,FIRE
+I smell something burning,FIRE
+The room is filled with smoke,FIRE
+Fire is spreading in the house,FIRE
+We need firefighters immediately,FIRE
+I am having chest pain,MEDICAL
+I cannot breathe properly,MEDICAL
+Someone has fainted,MEDICAL
+I need an ambulance,MEDICAL
+I am having a heart attack,MEDICAL
+I am bleeding badly,MEDICAL
+Someone is unconscious,MEDICAL
+I have severe chest pain,MEDICAL
+I am feeling very dizzy,MEDICAL
+A person has collapsed,MEDICAL
+I need urgent medical attention,MEDICAL
+Someone is having a seizure,MEDICAL
+I cannot stop bleeding,MEDICAL
+My father is not responding,MEDICAL
+I am struggling to breathe,MEDICAL
+Someone needs emergency treatment,MEDICAL
+I have severe difficulty breathing,MEDICAL
+A person is seriously injured,MEDICAL
+Please send medical assistance,MEDICAL
+Someone has lost consciousness,MEDICAL
+Someone is following me,PERSONAL_DANGER
+I think someone is watching me,PERSONAL_DANGER
+A stranger is trying to break in,PERSONAL_DANGER
+Someone is threatening me,PERSONAL_DANGER
+I am being attacked,PERSONAL_DANGER
+A person is chasing me,PERSONAL_DANGER
+Someone is trying to hurt me,PERSONAL_DANGER
+I feel unsafe right now,PERSONAL_DANGER
+Someone is outside my house,PERSONAL_DANGER
+A stranger is following me home,PERSONAL_DANGER
+I am being threatened,PERSONAL_DANGER
+Someone is trying to enter my room,PERSONAL_DANGER
+I am hiding from someone,PERSONAL_DANGER
+A person is behaving aggressively,PERSONAL_DANGER
+Someone is trying to grab me,PERSONAL_DANGER
+I am afraid for my safety,PERSONAL_DANGER
+There is an intruder in my house,PERSONAL_DANGER
+Someone is threatening my family,PERSONAL_DANGER
+I need protection from an attacker,PERSONAL_DANGER
+A stranger is trying to harm me,PERSONAL_DANGER
+I am watching television,NORMAL
+Can you help me with my homework,NORMAL
+The weather is beautiful today,NORMAL
+I am going to college,NORMAL
+Please bring me a glass of water,NORMAL
+I am reading a book,NORMAL
+We are having dinner,NORMAL
+I watched a fire safety documentary,NORMAL
+I am learning Python programming,NORMAL
+Can you help me cook dinner,NORMAL
+The movie was very interesting,NORMAL
+I will call you tomorrow,NORMAL
+I am going shopping,NORMAL
+My class starts at ten,NORMAL
+I need to complete my assignment,NORMAL
+We are planning a vacation,NORMAL
+I am listening to music,NORMAL
+Please open the window,NORMAL
+I am studying for my examination,NORMAL
+The bus will arrive soon,NORMAL
